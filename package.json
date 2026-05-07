@@ -4,11 +4,11 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "dev:host": "vite --host",
+    "dev": "node init && vite",
+    "dev:host": "node init && vite --host",
     "server": "npm --prefix backend run dev",
-    "dev:full": "concurrently \"npm run server\" \"npm run dev:host\"",
-    "build": "vite build",
+    "dev:full": "node init && concurrently \"npm run server\" \"npm run dev:host\"",
+    "build": "node init && vite build",
     "preview": "vite preview"
   },
   "dependencies": {
